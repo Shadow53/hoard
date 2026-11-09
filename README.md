@@ -1,3 +1,7 @@
+# MOVED TO CODEBERG
+
+Now hosted at https://codeberg.org/Shadow53/hoard
+
 # Hoard
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/b91e71ce-673e-466c-a6ff-2b877ec0dd97/deploy-status)](https://app.netlify.com/sites/hoard-docs/deploys)
